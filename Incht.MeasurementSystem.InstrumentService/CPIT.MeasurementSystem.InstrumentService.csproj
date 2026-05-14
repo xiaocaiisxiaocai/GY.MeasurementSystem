@@ -1,0 +1,217 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2C6B43F3-97DF-49DF-A77D-1D1A11C3980C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Incht.MeasurementSystem.InstrumentService</RootNamespace>
+    <AssemblyName>CPIT.MeasurementSystem.InstrumentService</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;TESTALL</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>server.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CPIT.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.Data, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.MeasurementSystem.Instruments, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\RefDLL\CPIT.MeasurementSystem.Instruments.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.MeasurementSystem.Instruments.Debug, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\RefDLL\CPIT.MeasurementSystem.Instruments.Debug.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.MeasurementSystem.Instruments.ShareScheduler, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\GY\CPIT.MeasurementSystem.Instruments.ShareScheduler.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=0.86.0.518, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <HintPath>..\packages\SharpZipLib.0.86.0\lib\20\ICSharpCode.SharpZipLib.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Ivi.Visa, Version=5.11.0.0, Culture=neutral, PublicKeyToken=a128c98f1d7717c1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\Ivi.Visa.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Keysight.Visa, Version=18.1.0.0, Culture=neutral, PublicKeyToken=7a01cdb2a9131f73, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\Keysight.Visa.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.Common, Version=15.1.40.49152, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.Common.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.DAQmx, Version=15.5.40.109, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.DAQmx.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.MStudioCLM, Version=15.1.40.49152, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.MStudioCLM.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.NI4882, Version=13.0.40.159, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.NI4882.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.NiLmClientDLL, Version=15.1.40.49152, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.NiLmClientDLL.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.VisaNS, Version=13.0.40.167, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.VisaNS.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CPIT.Windows, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\Newtonsoft.Json\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Instruments\PCM001PolarizationController.cs" />
+    <Compile Include="MeasurementSystem\InstrumentConfig.cs" />
+    <Compile Include="MeasurementSystem\UIHelper.cs" />
+    <Compile Include="MeasurementSystem\UserControlGPIBSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlGPIBSetting.Designer.cs">
+      <DependentUpon>UserControlGPIBSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlInstrumentSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlInstrumentSetting.Designer.cs">
+      <DependentUpon>UserControlInstrumentSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlLANSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlLANSetting.Designer.cs">
+      <DependentUpon>UserControlLANSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlSerialPortSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlSerialPortSetting.Designer.cs">
+      <DependentUpon>UserControlSerialPortSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestShare\FormTestClient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestShare\FormTestClient.Designer.cs">
+      <DependentUpon>FormTestClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestShare\FormTestServer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestShare\FormTestServer.Designer.cs">
+      <DependentUpon>FormTestServer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="MeasurementSystem\UserControlGPIBSetting.resx">
+      <DependentUpon>UserControlGPIBSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlInstrumentSetting.resx">
+      <DependentUpon>UserControlInstrumentSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlLANSetting.resx">
+      <DependentUpon>UserControlLANSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlSerialPortSetting.resx">
+      <DependentUpon>UserControlSerialPortSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestShare\FormTestClient.resx">
+      <DependentUpon>FormTestClient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestShare\FormTestServer.resx">
+      <DependentUpon>FormTestServer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="server.ico" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

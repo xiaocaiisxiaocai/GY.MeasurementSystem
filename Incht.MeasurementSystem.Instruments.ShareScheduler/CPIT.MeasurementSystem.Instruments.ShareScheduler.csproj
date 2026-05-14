@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F6076FEF-329A-40A3-A55D-8B2F1DD1A59C}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Incht.MeasurementSystem.Instruments.ShareScheduler</RootNamespace>
+    <AssemblyName>CPIT.MeasurementSystem.Instruments.ShareScheduler</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\..\..\RefDll\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CPIT.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.MeasurementSystem.Instruments, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.MeasurementSystem.Instruments.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=0.86.0.518, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\SharpZipLib.0.86.0\lib\20\ICSharpCode.SharpZipLib.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Communication\AbstractCommandClient.cs" />
+    <Compile Include="Communication\AbstractCommandServer.cs" />
+    <Compile Include="CommandRequestAttribute.cs" />
+    <Compile Include="Communication\Command\CommandData.cs" />
+    <Compile Include="Communication\Command\CommandHandler.cs" />
+    <Compile Include="Communication\Command\CommandReturn.cs" />
+    <Compile Include="Communication\Message\GZipHelper.cs" />
+    <Compile Include="Communication\Command\ICommands.cs" />
+    <Compile Include="Communication\Command\CommandController.cs" />
+    <Compile Include="Communication\Message\CommandMessageData.cs" />
+    <Compile Include="Communication\Message\MessageType.cs" />
+    <Compile Include="Communication\Client\AbstractSocketClient.cs" />
+    <Compile Include="Communication\Client\BasicSocketClient.cs" />
+    <Compile Include="Communication\Message\AbstractMessage.cs" />
+    <Compile Include="Communication\Message\IMessageHeader.cs" />
+    <Compile Include="Communication\Message\BasicHeader.cs" />
+    <Compile Include="Communication\Message\CommandMessage.cs" />
+    <Compile Include="Communication\Message\MessageException.cs" />
+    <Compile Include="Communication\Server\AbstractSocketServer.cs" />
+    <Compile Include="Communication\Server\BasicSocketServer.cs" />
+    <Compile Include="Communication\Server\ClientInfo.cs" />
+    <Compile Include="Communication\Server\ClientInfoList.cs" />
+    <Compile Include="Communication\NetworkTCPSetting.cs" />
+    <Compile Include="Communication\SocketHandler\AbstractAsyncTcpSocketClientHandler.cs" />
+    <Compile Include="Communication\SocketHandler\AbstractTcpSocketClientHandler.cs" />
+    <Compile Include="Communication\SocketHandler\AsyncSocketClientHandler.cs" />
+    <Compile Include="Communication\SocketHandler\AsyncSocketClientHandlerReceiveQueue.cs" />
+    <Compile Include="Communication\SocketHandler\ReceiveMessageStateObject.cs" />
+    <Compile Include="Communication\SocketHandler\SocketStateObject.cs" />
+    <Compile Include="Communication\SocketHandler\SSLSocket.cs" />
+    <Compile Include="Communication\SocketHandler\TcpSocket.cs" />
+    <Compile Include="Communication\SocketHandler\TcpSocketAsync.cs" />
+    <Compile Include="Communication\SocketHandler\TcpSocketException.cs" />
+    <Compile Include="Communication\Threads\AbstractThread.cs" />
+    <Compile Include="Communication\ICommandClient.cs" />
+    <Compile Include="Communication\ICommandServer.cs" />
+    <Compile Include="CommandHandlerExtensions.cs" />
+    <Compile Include="IClientController.cs" />
+    <Compile Include="IServerController.cs" />
+    <Compile Include="IServerShareScheduler.cs" />
+    <Compile Include="IShareClient.cs" />
+    <Compile Include="PointTest\PointTestClientController.cs" />
+    <Compile Include="PointTest\Commands\ClientCommands.cs" />
+    <Compile Include="PointTest\Commands\Data\QueueStatus.cs" />
+    <Compile Include="PointTest\Commands\Data\ClientResultQueue.cs" />
+    <Compile Include="PointTest\Commands\Data\ServerGetQueueInfo.cs" />
+    <Compile Include="PointTest\Commands\Data\ServerSetAddQueue.cs" />
+    <Compile Include="PointTest\Commands\Data\ServerSetRemoveQueue.cs" />
+    <Compile Include="PointTest\Commands\ServerCommands.cs" />
+    <Compile Include="PointTest\PointTestServerController.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ServerShareScheduler.cs" />
+    <Compile Include="ShareClient.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

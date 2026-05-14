@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8EA95839-1F68-47C4-BEF4-B9041F606E91}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Incht.BusinessLogic</RootNamespace>
+    <AssemblyName>CPIT.BusinessLogic</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CPIT.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.Data, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.Windows, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Windows.dll</HintPath>
+      <Aliases>global,CPITWindowsLegacy</Aliases>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Controller\ModifyDatabaseVersion.cs" />
+    <Compile Include="Controller\DataSourceController.cs" />
+    <Compile Include="Controller\ModifyProductClass.cs" />
+    <Compile Include="Controller\ModifyProductInfo.cs" />
+    <Compile Include="Controller\ModifyProductType.cs" />
+    <Compile Include="Controller\ModifyResultSetting.cs" />
+    <Compile Include="Controller\ModifyRoleInfo.cs" />
+    <Compile Include="Controller\ModifySpecInfo.cs" />
+    <Compile Include="Controller\ModifySpecInfoLog.cs" />
+    <Compile Include="Controller\ModifySpecItem.cs" />
+    <Compile Include="Controller\ModifyStationInfo.cs" />
+    <Compile Include="Controller\SystemController.cs" />
+    <Compile Include="Controller\ModifyTemplateInfo.cs" />
+    <Compile Include="Controller\ModifyTestInfo.cs" />
+    <Compile Include="Controller\ModifyTestSystem.cs" />
+    <Compile Include="Controller\ModifyTestSystemGroup.cs" />
+    <Compile Include="Controller\ModifyUserInfo.cs" />
+    <Compile Include="Controller\ModifyUserPurview.cs" />
+    <Compile Include="Controller\ModifyWorkInfo.cs" />
+    <Compile Include="Controller\ModifyWorkOrderDetail.cs" />
+    <Compile Include="DbClientType.cs" />
+    <Compile Include="DbFactory.cs" />
+    <Compile Include="DomainModel\DatabaseVersion.cs" />
+    <Compile Include="DomainModel\ProductClass.cs" />
+    <Compile Include="DomainModel\ProductInfo.cs" />
+    <Compile Include="DomainModel\ProductType.cs" />
+    <Compile Include="DomainModel\ResultSetting.cs" />
+    <Compile Include="DomainModel\RoleInfo.cs" />
+    <Compile Include="DomainModel\SpecInfo.cs" />
+    <Compile Include="DomainModel\SpecInfoLog.cs" />
+    <Compile Include="DomainModel\SpecItem.cs" />
+    <Compile Include="DomainModel\StationInfo.cs" />
+    <Compile Include="DomainModel\TemplateInfo.cs" />
+    <Compile Include="DomainModel\TestInfo.cs" />
+    <Compile Include="DomainModel\TestItem.cs" />
+    <Compile Include="Model\ReferenceTestItem.cs" />
+    <Compile Include="Model\TestSource.cs" />
+    <Compile Include="DomainModel\TestSystem.cs" />
+    <Compile Include="DomainModel\TestSystemGroup.cs" />
+    <Compile Include="DomainModel\UserInfo.cs" />
+    <Compile Include="DomainModel\UserPurview.cs" />
+    <Compile Include="DomainModel\WorkInfo.cs" />
+    <Compile Include="DomainModel\WorkOrderDetail.cs" />
+    <Compile Include="Model\ComputeSettingItem.cs" />
+    <Compile Include="Model\RoleInfo.cs" />
+    <Compile Include="Model\TestInfoData.cs" />
+    <Compile Include="Model\TestTypeItem.cs" />
+    <Compile Include="Model\TPointTestItem.cs" />
+    <Compile Include="Model\UserInfo.cs" />
+    <Compile Include="Model\WorkInfoSpecItem.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repository\BaseRepository.cs" />
+    <Compile Include="Repository\DatabaseRepository.cs" />
+    <Compile Include="Repository\DatabaseVersionRepository.cs" />
+    <Compile Include="Repository\IRepository.cs" />
+    <Compile Include="Repository\ModifyType.cs" />
+    <Compile Include="Repository\ProductClassRepository.cs" />
+    <Compile Include="Repository\ProductInfoRepository.cs" />
+    <Compile Include="Repository\ProductTypeRepository.cs" />
+    <Compile Include="Repository\ResultSettingRepository.cs" />
+    <Compile Include="Repository\RoleInfoRepository.cs" />
+    <Compile Include="Repository\SpecInfoLogRepository.cs" />
+    <Compile Include="Repository\SpecInfoRepository.cs" />
+    <Compile Include="Repository\SpecItemRepository.cs" />
+    <Compile Include="Repository\StationInfoRepository.cs" />
+    <Compile Include="Repository\TemplateInfoRepository.cs" />
+    <Compile Include="Repository\TestInfoRepository.cs" />
+    <Compile Include="Repository\TestSystemGroupRepository.cs" />
+    <Compile Include="Repository\TestSystemRepository.cs" />
+    <Compile Include="Repository\UserInfoRepository.cs" />
+    <Compile Include="Repository\UserPurviewRepository.cs" />
+    <Compile Include="Repository\WorkInfoRepository.cs" />
+    <Compile Include="Repository\WorkOrderDetailRepository.cs" />
+    <Compile Include="Setting\AppData.cs" />
+    <Compile Include="Setting\SecretkeyData.cs" />
+    <Compile Include="Setting\SystemSetting.cs" />
+    <Compile Include="ViewModel\DatabaseModel.cs" />
+    <Compile Include="ViewModel\DatabaseVersionModifyModel.cs" />
+    <Compile Include="ViewModel\DemoModel.cs" />
+    <Compile Include="ViewModel\LicenseExpiredModel.cs" />
+    <Compile Include="ViewModel\LicensingModel.cs" />
+    <Compile Include="ViewModel\LoginModel.cs" />
+    <Compile Include="ViewModel\ModifyPasswordModel.cs" />
+    <Compile Include="ViewModel\ProductClassModifyModel.cs" />
+    <Compile Include="ViewModel\ProductInfoModifyModel.cs" />
+    <Compile Include="ViewModel\ProductTypeModifyModel.cs" />
+    <Compile Include="ViewModel\ResultSettingModifyModel.cs" />
+    <Compile Include="ViewModel\RoleInfoModifyModel.cs" />
+    <Compile Include="ViewModel\SerialNumberInfoModel.cs" />
+    <Compile Include="ViewModel\SpecInfoLogModifyModel.cs" />
+    <Compile Include="ViewModel\SpecInfoModifyModel.cs" />
+    <Compile Include="ViewModel\SpecItemModifyModel.cs" />
+    <Compile Include="ViewModel\StationInfoModifyModel.cs" />
+    <Compile Include="ViewModel\SystemSettingModel.cs" />
+    <Compile Include="ViewModel\TemplateInfoModifyModel.cs" />
+    <Compile Include="ViewModel\TestInfoModifyModel.cs" />
+    <Compile Include="ViewModel\TestSystemModifyModel.cs" />
+    <Compile Include="ViewModel\TestSystemGroupModifyModel.cs" />
+    <Compile Include="ViewModel\UserInfoModifyModel.cs" />
+    <Compile Include="ViewModel\UserPurviewModifyModel.cs" />
+    <Compile Include="ViewModel\WorkInfoModifyModel.cs" />
+    <Compile Include="ViewModel\WorkOrderDetailModifyModel.cs" />
+    <Compile Include="ViewModel\WorkSelectModel.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

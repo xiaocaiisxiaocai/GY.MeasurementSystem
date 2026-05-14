@@ -1,0 +1,65 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36107.64
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CPIT.MeasurementSystem.WinForm", "Incht.MeasurementSystem.WinForm\CPIT.MeasurementSystem.WinForm.csproj", "{9D98425C-707E-4862-B329-1FDB68605109}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CPIT.BusinessLogic", "Incht.BusinessLogic\CPIT.BusinessLogic.csproj", "{8EA95839-1F68-47C4-BEF4-B9041F606E91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CPIT.MeasurementSystem.Framework", "Incht.MeasurementSystem.Framework\CPIT.MeasurementSystem.Framework.csproj", "{553A5B0E-F2FD-4FB0-827E-1A4127873A34}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CPIT.MeasurementSystem.Templates", "Incht.MeasurementSystem.Templates\CPIT.MeasurementSystem.Templates.csproj", "{8570A732-6B24-44EC-AC4A-45DB00105E3F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "MeasurementSystem", "MeasurementSystem", "{AB3574E4-20C0-44A1-B2DE-77A95CDCFA33}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CPIT.MeasurementSystem.InstrumentService", "Incht.MeasurementSystem.InstrumentService\CPIT.MeasurementSystem.InstrumentService.csproj", "{2C6B43F3-97DF-49DF-A77D-1D1A11C3980C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test", "Test\Test.csproj", "{4439278C-4B42-4905-9A9E-4A782AE8C526}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D98425C-707E-4862-B329-1FDB68605109}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D98425C-707E-4862-B329-1FDB68605109}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D98425C-707E-4862-B329-1FDB68605109}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D98425C-707E-4862-B329-1FDB68605109}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EA95839-1F68-47C4-BEF4-B9041F606E91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EA95839-1F68-47C4-BEF4-B9041F606E91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EA95839-1F68-47C4-BEF4-B9041F606E91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EA95839-1F68-47C4-BEF4-B9041F606E91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{553A5B0E-F2FD-4FB0-827E-1A4127873A34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{553A5B0E-F2FD-4FB0-827E-1A4127873A34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{553A5B0E-F2FD-4FB0-827E-1A4127873A34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{553A5B0E-F2FD-4FB0-827E-1A4127873A34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8570A732-6B24-44EC-AC4A-45DB00105E3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8570A732-6B24-44EC-AC4A-45DB00105E3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8570A732-6B24-44EC-AC4A-45DB00105E3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8570A732-6B24-44EC-AC4A-45DB00105E3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C6B43F3-97DF-49DF-A77D-1D1A11C3980C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C6B43F3-97DF-49DF-A77D-1D1A11C3980C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C6B43F3-97DF-49DF-A77D-1D1A11C3980C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C6B43F3-97DF-49DF-A77D-1D1A11C3980C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4439278C-4B42-4905-9A9E-4A782AE8C526}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4439278C-4B42-4905-9A9E-4A782AE8C526}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4439278C-4B42-4905-9A9E-4A782AE8C526}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4439278C-4B42-4905-9A9E-4A782AE8C526}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9D98425C-707E-4862-B329-1FDB68605109} = {AB3574E4-20C0-44A1-B2DE-77A95CDCFA33}
+		{8EA95839-1F68-47C4-BEF4-B9041F606E91} = {AB3574E4-20C0-44A1-B2DE-77A95CDCFA33}
+		{553A5B0E-F2FD-4FB0-827E-1A4127873A34} = {AB3574E4-20C0-44A1-B2DE-77A95CDCFA33}
+		{8570A732-6B24-44EC-AC4A-45DB00105E3F} = {AB3574E4-20C0-44A1-B2DE-77A95CDCFA33}
+		{2C6B43F3-97DF-49DF-A77D-1D1A11C3980C} = {AB3574E4-20C0-44A1-B2DE-77A95CDCFA33}
+		{4439278C-4B42-4905-9A9E-4A782AE8C526} = {AB3574E4-20C0-44A1-B2DE-77A95CDCFA33}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7FE75824-5BB2-4891-B23D-2A62257B5BE7}
+	EndGlobalSection
+EndGlobal

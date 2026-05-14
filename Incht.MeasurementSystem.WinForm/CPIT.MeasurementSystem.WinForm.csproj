@@ -1,0 +1,733 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9D98425C-707E-4862-B329-1FDB68605109}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Incht.WinForm</RootNamespace>
+    <AssemblyName>CPIT.TestSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>CustomResources\icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CPIT.Common, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.Common.Excel, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Common.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.Data, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.MeasurementSystem.Instruments, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\GY\CPIT.MeasurementSystem.Instruments.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.MeasurementSystem.Instruments.Debug, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\GY\CPIT.MeasurementSystem.Instruments.Debug.dll</HintPath>
+    </Reference>
+    <Reference Include="CPIT.MeasurementSystem.Instruments.ShareScheduler, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\GY\CPIT.MeasurementSystem.Instruments.ShareScheduler.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=0.86.0.518, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <HintPath>..\packages\SharpZipLib.0.86.0\lib\20\ICSharpCode.SharpZipLib.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Ivi.Visa, Version=5.11.0.0, Culture=neutral, PublicKeyToken=a128c98f1d7717c1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\Ivi.Visa.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Keysight.Visa, Version=18.1.0.0, Culture=neutral, PublicKeyToken=7a01cdb2a9131f73, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\Keysight.Visa.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.Common, Version=15.1.40.49152, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.Common.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.DAQmx, Version=15.5.40.109, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.DAQmx.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.MStudioCLM, Version=15.1.40.49152, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.MStudioCLM.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.NI4882, Version=13.0.40.159, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.NI4882.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.NiLmClientDLL, Version=15.1.40.49152, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.NiLmClientDLL.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.VisaNS, Version=13.0.40.167, Culture=neutral, PublicKeyToken=dc6ad606294fc298, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\InstrumentRuntime\NationalInstruments.VisaNS.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CPIT.Windows, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\CPIT.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\Newtonsoft.Json\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="log4net, Version=2.0.11.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\RefDll\RefDll20200331\RefDll\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI, Version=2.5.1.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TeeChart, Version=4.1.2010.8046, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\RefDll\RefDll\TeeChart.dll</HintPath>
+    </Reference>
+    <Reference Include="TeeChart.Languages, Version=4.1.2010.8046, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\RefDll\RefDll\TeeChart.Languages.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BindingSNSystem\FormBindingSN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BindingSNSystem\FormBindingSN.Designer.cs">
+      <DependentUpon>FormBindingSN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BindingSNSystem\FormSerialNumberManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BindingSNSystem\FormSerialNumberManage.Designer.cs">
+      <DependentUpon>FormSerialNumberManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Framework\AboutBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Framework\AboutBox.Designer.cs">
+      <DependentUpon>AboutBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Framework\FormContactUs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Framework\FormContactUs.Designer.cs">
+      <DependentUpon>FormContactUs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Framework\FormDatabase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Framework\FormDatabase.Designer.cs">
+      <DependentUpon>FormDatabase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Framework\FormDocument.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Framework\FormDocument.Designer.cs">
+      <DependentUpon>FormDocument.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Framework\FormHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Framework\FormHistory.Designer.cs">
+      <DependentUpon>FormHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Framework\FormLicenseExpired.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Framework\FormLicenseExpired.Designer.cs">
+      <DependentUpon>FormLicenseExpired.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Framework\FormLicensing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Framework\FormLicensing.Designer.cs">
+      <DependentUpon>FormLicensing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Framework\FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Framework\FormMain.Designer.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Framework\StaticImage.cs" />
+    <Compile Include="Framework\TestSystemTypeSetting.cs" />
+    <Compile Include="Framework\TChart.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Framework\UIHelper.cs" />
+    <Compile Include="MeasurementSystem\CPIT\FormCPITLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\CPIT\FormCPITLogin.Designer.cs">
+      <DependentUpon>FormCPITLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormLogin.Designer.cs">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormMessageBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormMessageBox.Designer.cs">
+      <DependentUpon>FormMessageBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormModifyPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormModifyPassword.Designer.cs">
+      <DependentUpon>FormModifyPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormProductInfoManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormProductInfoManage.Designer.cs">
+      <DependentUpon>FormProductInfoManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormProductInfoModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormProductInfoModify.Designer.cs">
+      <DependentUpon>FormProductInfoModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormProductTypeManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormProductTypeManage.Designer.cs">
+      <DependentUpon>FormProductTypeManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormProductTypeModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormProductTypeModify.Designer.cs">
+      <DependentUpon>FormProductTypeModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormResultSettingManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormResultSettingManage.Designer.cs">
+      <DependentUpon>FormResultSettingManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormResultSettingModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormResultSettingModify.Designer.cs">
+      <DependentUpon>FormResultSettingModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSpecInfoManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSpecInfoManage.Designer.cs">
+      <DependentUpon>FormSpecInfoManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSpecInfoModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSpecInfoModify.Designer.cs">
+      <DependentUpon>FormSpecInfoModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSpecInfoModify_AutoCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSpecInfoModify_AutoCreate.Designer.cs">
+      <DependentUpon>FormSpecInfoModify_AutoCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSpecItemManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSpecItemManage.Designer.cs">
+      <DependentUpon>FormSpecItemManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSpecItemModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSpecItemModify.Designer.cs">
+      <DependentUpon>FormSpecItemModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormProductClassModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormProductClassModify.Designer.cs">
+      <DependentUpon>FormProductClassModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormStationInfoManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormStationInfoManage.Designer.cs">
+      <DependentUpon>FormStationInfoManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormStationInfoModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormStationInfoModify.Designer.cs">
+      <DependentUpon>FormStationInfoModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormTestSystemModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormTestSystemModify.Designer.cs">
+      <DependentUpon>FormTestSystemModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormTestSystemGroupModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormTestSystemGroupModify.Designer.cs">
+      <DependentUpon>FormTestSystemGroupModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormUserInfoManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormUserInfoManage.Designer.cs">
+      <DependentUpon>FormUserInfoManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormUserInfoModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormUserInfoModify.Designer.cs">
+      <DependentUpon>FormUserInfoModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\InstrumentConfig.cs" />
+    <Compile Include="MeasurementSystem\MessageLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlGPIBSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlGPIBSetting.Designer.cs">
+      <DependentUpon>UserControlGPIBSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlInstrumentSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlInstrumentSetting.Designer.cs">
+      <DependentUpon>UserControlInstrumentSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlLANSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlLANSetting.Designer.cs">
+      <DependentUpon>UserControlLANSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\UserControlPointTestSystem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\UserControlPointTestSystem.Designer.cs">
+      <DependentUpon>UserControlPointTestSystem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlPortSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlPortSetting.Designer.cs">
+      <DependentUpon>UserControlPortSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlSerialPortSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlSerialPortSetting.Designer.cs">
+      <DependentUpon>UserControlSerialPortSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlSweepProgress.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlSweepProgress.Designer.cs">
+      <DependentUpon>UserControlSweepProgress.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\FormInstrumentSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\FormInstrumentSetting.Designer.cs">
+      <DependentUpon>FormInstrumentSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\FormMeasurementTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\FormMeasurementTest.Designer.cs">
+      <DependentUpon>FormMeasurementTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\FormQuery.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\FormQuery.Designer.cs">
+      <DependentUpon>FormQuery.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\FormQueryByOperator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\FormQueryByOperator.Designer.cs">
+      <DependentUpon>FormQueryByOperator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\FormQueryByTestSystem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\FormQueryByTestSystem.Designer.cs">
+      <DependentUpon>FormQueryByTestSystem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\FormQueryByYield.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\FormQueryByYield.Designer.cs">
+      <DependentUpon>FormQueryByYield.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\FormQueryDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\FormQueryDetail.Designer.cs">
+      <DependentUpon>FormQueryDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\FormReferencecs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\FormReferencecs.Designer.cs">
+      <DependentUpon>FormReferencecs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\FormSystemSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\FormSystemSetting.Designer.cs">
+      <DependentUpon>FormSystemSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointTestSystem\MeasurementController.cs" />
+    <Compile Include="PointTestSystem\MeasurementProcess.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PointTestSystem\ReferencesProcess.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlTempSettting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlTempSettting.Designer.cs">
+      <DependentUpon>UserControlTempSettting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlTestGroupOrder.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlTestGroupOrder.Designer.cs">
+      <DependentUpon>UserControlTestGroupOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlTestSystemItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlTestSystemItem.Designer.cs">
+      <DependentUpon>UserControlTestSystemItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlWorkTestTip.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\UserControlWorkTestTip.Designer.cs">
+      <DependentUpon>UserControlWorkTestTip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PrintReportSystem\FormBatchPrint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintReportSystem\FormBatchPrint.Designer.cs">
+      <DependentUpon>FormBatchPrint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PrintReportSystem\FormExpandDataModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintReportSystem\FormExpandDataModify.Designer.cs">
+      <DependentUpon>FormExpandDataModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PrintReportSystem\FormPrintReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintReportSystem\FormPrintReports.Designer.cs">
+      <DependentUpon>FormPrintReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PrintReportSystem\PrintProcessCopy.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PrintReportSystem\PrintProcess.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSelectWorkInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeasurementSystem\FormSelectWorkInfo.Designer.cs">
+      <DependentUpon>FormSelectWorkInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="BindingSNSystem\FormBindingSN.resx">
+      <DependentUpon>FormBindingSN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BindingSNSystem\FormSerialNumberManage.resx">
+      <DependentUpon>FormSerialNumberManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Framework\AboutBox.resx">
+      <DependentUpon>AboutBox.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Framework\FormContactUs.resx">
+      <DependentUpon>FormContactUs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Framework\FormDatabase.resx">
+      <DependentUpon>FormDatabase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Framework\FormDocument.resx">
+      <DependentUpon>FormDocument.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Framework\FormHistory.resx">
+      <DependentUpon>FormHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Framework\FormLicenseExpired.resx">
+      <DependentUpon>FormLicenseExpired.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Framework\FormLicensing.resx">
+      <DependentUpon>FormLicensing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Framework\FormMain.resx">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\CPIT\FormCPITLogin.resx">
+      <DependentUpon>FormCPITLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormLogin.resx">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormMessageBox.resx">
+      <DependentUpon>FormMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormModifyPassword.resx">
+      <DependentUpon>FormModifyPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormProductInfoManage.resx">
+      <DependentUpon>FormProductInfoManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormProductInfoModify.resx">
+      <DependentUpon>FormProductInfoModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormProductTypeManage.resx">
+      <DependentUpon>FormProductTypeManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormProductTypeModify.resx">
+      <DependentUpon>FormProductTypeModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormResultSettingManage.resx">
+      <DependentUpon>FormResultSettingManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormResultSettingModify.resx">
+      <DependentUpon>FormResultSettingModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormSpecInfoManage.resx">
+      <DependentUpon>FormSpecInfoManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormSpecInfoModify.resx">
+      <DependentUpon>FormSpecInfoModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormProductClassModify.resx">
+      <DependentUpon>FormProductClassModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormSpecInfoModify_AutoCreate.resx">
+      <DependentUpon>FormSpecInfoModify_AutoCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormSpecItemManage.resx">
+      <DependentUpon>FormSpecItemManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormSpecItemModify.resx">
+      <DependentUpon>FormSpecItemModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormStationInfoManage.resx">
+      <DependentUpon>FormStationInfoManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormStationInfoModify.resx">
+      <DependentUpon>FormStationInfoModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormTestSystemModify.resx">
+      <DependentUpon>FormTestSystemModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormTestSystemGroupModify.resx">
+      <DependentUpon>FormTestSystemGroupModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormUserInfoManage.resx">
+      <DependentUpon>FormUserInfoManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormUserInfoModify.resx">
+      <DependentUpon>FormUserInfoModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlGPIBSetting.resx">
+      <DependentUpon>UserControlGPIBSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlInstrumentSetting.resx">
+      <DependentUpon>UserControlInstrumentSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlLANSetting.resx">
+      <DependentUpon>UserControlLANSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestSystem\UserControlPointTestSystem.resx">
+      <DependentUpon>UserControlPointTestSystem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlPortSetting.resx">
+      <DependentUpon>UserControlPortSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlSerialPortSetting.resx">
+      <DependentUpon>UserControlSerialPortSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlSweepProgress.resx">
+      <DependentUpon>UserControlSweepProgress.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestSystem\FormInstrumentSetting.resx">
+      <DependentUpon>FormInstrumentSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestSystem\FormMeasurementTest.resx">
+      <DependentUpon>FormMeasurementTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestSystem\FormQuery.resx">
+      <DependentUpon>FormQuery.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestSystem\FormQueryByOperator.resx">
+      <DependentUpon>FormQueryByOperator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestSystem\FormQueryByTestSystem.resx">
+      <DependentUpon>FormQueryByTestSystem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestSystem\FormQueryByYield.resx">
+      <DependentUpon>FormQueryByYield.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestSystem\FormQueryDetail.resx">
+      <DependentUpon>FormQueryDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestSystem\FormReferencecs.resx">
+      <DependentUpon>FormReferencecs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointTestSystem\FormSystemSetting.resx">
+      <DependentUpon>FormSystemSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlTempSettting.resx">
+      <DependentUpon>UserControlTempSettting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlTestGroupOrder.resx">
+      <DependentUpon>UserControlTestGroupOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlTestSystemItem.resx">
+      <DependentUpon>UserControlTestSystemItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\UserControlWorkTestTip.resx">
+      <DependentUpon>UserControlWorkTestTip.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintReportSystem\FormBatchPrint.resx">
+      <DependentUpon>FormBatchPrint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintReportSystem\FormExpandDataModify.resx">
+      <DependentUpon>FormExpandDataModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintReportSystem\FormPrintReports.resx">
+      <DependentUpon>FormPrintReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeasurementSystem\FormSelectWorkInfo.resx">
+      <DependentUpon>FormSelectWorkInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.config" />
+    <None Include="log4net.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Incht.BusinessLogic\CPIT.BusinessLogic.csproj">
+      <Project>{8ea95839-1f68-47c4-bef4-b9041f606e91}</Project>
+      <Name>CPIT.BusinessLogic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Incht.MeasurementSystem.Framework\CPIT.MeasurementSystem.Framework.csproj">
+      <Project>{553a5b0e-f2fd-4fb0-827e-1a4127873a34}</Project>
+      <Name>CPIT.MeasurementSystem.Framework</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Incht.MeasurementSystem.Templates\CPIT.MeasurementSystem.Templates.csproj">
+      <Project>{8570a732-6b24-44ec-ac4a-45db00105e3f}</Project>
+      <Name>CPIT.MeasurementSystem.Templates</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CustomResources\icon.ico" />
+    <Content Include="CustomResources\spinner.gif" />
+    <Content Include="CustomResources\Start_64.png" />
+    <Content Include="CustomResources\stop_64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CustomResources\CPIT\cplogo.bmp" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
